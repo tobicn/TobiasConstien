@@ -8,7 +8,8 @@ date: 2026-03-10
 location: "Montreal, Canada"
 ---
 
-A poster presentation on our meta-analysis on the relation of pretend play and executive functions in early childhood from the **TEDDY Project** at the 2026 CDS Conference in Montreal..
+A poster presentation on our meta-analysis on the relation of pretend play and executive functions in early childhood from the **TEDDY Project** at the 2026 CDS Conference in Montreal.
+
  
   [Download Poster]({{ 'files/2026-03-10-a-head-taller-poster.pdf' | relative_url }}){: .btn .btn--primary target="_blank" rel="noopener"}
 
