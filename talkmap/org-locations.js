@@ -5,6 +5,11 @@ var addressPoints = [
     -6.2246268
   ],
   [
+    "Irish First-Time Fathers' Experience of the Transition into Fatherhood<br />5th Aidan P. Moran Research Day; University College Dublin",
+    53.3068499,
+    -6.2246268
+  ],
+  [
     "Current Research Efforts in the Field of Dramatherapy<br />World Alliance of Dramatherapy (WADth) Conference; Amersfoort, Netherlands",
     52.1637703,
     5.4088845
@@ -33,11 +38,6 @@ var addressPoints = [
     "*Screens, Sleep, and Cognition*: A buffering role for sleep in toddlers' cognitive development<br />Sleep Europe 2026 (ESRS); Maastricht, Netherlands",
     50.8512438,
     5.6909768
-  ],
-  [
-    "Irish First-Time Fathers' Experience of the Transition into Fatherhood<br />5th Aidan P. Moran Research Day; University College Dublin",
-    53.3068499,
-    -6.2246268
   ],
   [
     "Nurturing a Research-Confident and Capable Dramatherapy Profession<br />Annual Conference of the British Association of Dramatherapy; Online",
