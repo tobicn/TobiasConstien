@@ -1,7 +1,7 @@
 ---
 title: "Irish First-Time Fathers' Experience of the Transition into Fatherhood"
 collection: talks
-type: "Talk"
+type: "Poster"
 permalink: /talks/2026-12-02-faterhood-identity-poster
 venue: "5th Aidan P. Moran Research Day"
 date: 2026-12-02
