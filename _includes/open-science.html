@@ -1,0 +1,74 @@
+<style>
+.open-science { display: flex; flex-wrap: wrap; gap: .5em; margin: 1em 0; }
+
+/* OSF / COS-style badge: coloured icon block + label, rounded corners */
+.open-science .os-badge {
+  --c: #337ab7;
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid var(--c);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  color: #263947 !important;
+  font-size: .8em;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .15);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.open-science .os-badge:hover,
+.open-science .os-badge:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, .2);
+}
+.open-science .os-ico {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.4em;
+  padding: .7em .6em;
+  background: var(--c);
+  color: #fff;
+  font-size: 1.2em;
+}
+.open-science .os-lbl { display: flex; align-items: center; padding: .7em .9em; }
+
+/* One colour per type - change freely */
+.open-science .os-oa        { --c: #f39c12; }
+.open-science .os-preprint  { --c: #2a7fb8; }
+.open-science .os-prereg    { --c: #27ae60; }
+.open-science .os-data      { --c: #337ab7; }
+.open-science .os-code      { --c: #34495e; }
+.open-science .os-materials { --c: #8e44ad; }
+.open-science .os-osf       { --c: #263947; }
+
+/* Icon hover animations */
+.open-science .os-ico i { display: inline-block; transition: transform .25s ease; }
+.open-science .os-ico i.icon-open { display: none; }
+.open-science .os-badge:hover .icon-closed { display: none; }
+.open-science .os-badge:hover .icon-open { display: inline-block; animation: os-pop .3s ease; }
+.open-science .os-badge:hover .fa-file-alt { transform: translateY(-3px); }
+.open-science .os-badge:hover .fa-clipboard-check { transform: scale(1.3); }
+.open-science .os-badge:hover .fa-code { transform: scaleX(1.3); }
+.open-science .os-badge:hover .fa-database { animation: os-bounce .5s ease; }
+.open-science .os-badge:hover .fa-toolbox { animation: os-wiggle .5s ease; }
+.open-science .os-badge:hover .fa-folder-open { transform: scale(1.25); }
+@keyframes os-pop { 0% { transform: scale(.6); } 60% { transform: scale(1.3); } 100% { transform: scale(1); } }
+@keyframes os-bounce { 0%,100% { transform: translateY(0); } 40% { transform: translateY(-4px); } 70% { transform: translateY(1px); } }
+@keyframes os-wiggle { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-15deg); } 75% { transform: rotate(15deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .open-science .os-badge, .open-science .os-ico i { transition: none; animation: none !important; }
+  .open-science .os-badge:hover { transform: none; }
+}
+</style>
+<div class="open-science">
+{%- if include.paper -%}<a href="{{ include.paper }}" class="os-badge os-oa" target="_blank" rel="noopener"><span class="os-ico"><i class="fas fa-lock icon-closed"></i><i class="fas fa-lock-open icon-open"></i></span><span class="os-lbl">Open Access</span></a>{%- endif -%}
+{%- if include.preprint -%}<a href="{{ include.preprint }}" class="os-badge os-preprint" target="_blank" rel="noopener"><span class="os-ico"><i class="fas fa-file-alt"></i></span><span class="os-lbl">Preprint</span></a>{%- endif -%}
+{%- if include.prereg -%}<a href="{{ include.prereg }}" class="os-badge os-prereg" target="_blank" rel="noopener"><span class="os-ico"><i class="fas fa-clipboard-check"></i></span><span class="os-lbl">Preregistered</span></a>{%- endif -%}
+{%- if include.data -%}<a href="{{ include.data }}" class="os-badge os-data" target="_blank" rel="noopener"><span class="os-ico"><i class="fas fa-database"></i></span><span class="os-lbl">Open Data</span></a>{%- endif -%}
+{%- if include.code -%}<a href="{{ include.code }}" class="os-badge os-code" target="_blank" rel="noopener"><span class="os-ico"><i class="fas fa-code"></i></span><span class="os-lbl">Open Code</span></a>{%- endif -%}
+{%- if include.materials -%}<a href="{{ include.materials }}" class="os-badge os-materials" target="_blank" rel="noopener"><span class="os-ico"><i class="fas fa-toolbox"></i></span><span class="os-lbl">Open Materials</span></a>{%- endif -%}
+{%- if include.osf -%}<a href="{{ include.osf }}" class="os-badge os-osf" target="_blank" rel="noopener"><span class="os-ico"><i class="fas fa-folder-open"></i></span><span class="os-lbl">OSF Project</span></a>{%- endif -%}
+</div>
