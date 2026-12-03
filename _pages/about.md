@@ -69,6 +69,8 @@ My wonderful, fun [PhD project](https://www.ucdbabylab.com/teddy-project) on tod
 
 A meaningful qualitative study on the experience of becoming a father for the very first time, which I developed and conducted out of a shared interest with my colleague and fellow PhD candidate Donagh Seaver-O'Leary. We interviewed fourteen first-time fathers in Ireland and analysed their experiences using an interpretative phenomenological approach. The manuscript is currently under review with *Journal of Child and Family Studies*.
 
+You can also take a look at our [poster](https://tobicn.github.io/TobiasConstien/talks/2026-12-02-faterhood-identity-poster), which we presented in December 2026 at the Research Day of the UCD School of Psychology.
+
 </details>
 
 <details class="project" markdown="1">
