@@ -5,6 +5,7 @@ type: "Talk"
 permalink: /talks/2026-08-27-playful-minds
 venue: "International Infant and Child Development Conference"
 date: 2026-08-27
+slideshow: true
 location: "Lancaster University, UK"
 ---
 
