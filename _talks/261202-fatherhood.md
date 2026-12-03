@@ -1,5 +1,5 @@
 ---
-title: "*Irish First-Time Fathers' Experience of the Transition into Fatherhood"
+title: "Irish First-Time Fathers' Experience of the Transition into Fatherhood"
 collection: talks
 type: "Talk"
 permalink: /talks/2026-12-02-faterhood-identity-poster
