@@ -19,7 +19,7 @@ Executive functions emerge gradually in early childhood and are predictive of a 
 # Poster
 
 <div class="pswp-gallery">
-  <a href="{{ 'files/2026-03-10-a-head-taller-poster.pdf' | relative_url }}" data-pswp-width="9934" data-pswp-height="14044" target="_blank">
-    <img src="{{ 'files/2026-03-10-a-head-taller-poster.pdf' | relative_url }}" alt="A Head Taller - Poster" style="max-width:100%">
+  <a href="{{ 'files/2026-03-10-a-head-taller-poster.jpg' | relative_url }}" data-pswp-width="9934" data-pswp-height="14044" target="_blank">
+    <img src="{{ 'files/2026-03-10-a-head-taller-poster.jpg' | relative_url }}" alt="A Head Taller - Poster" style="max-width:100%">
   </a>
 </div>
