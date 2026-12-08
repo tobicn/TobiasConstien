@@ -5,10 +5,11 @@
 .slideshow-wrap .slideshow a { display: none; }
 .slideshow-wrap .slideshow a.current { display: block; }
 .slideshow-wrap .slideshow img { display: block; width: 100%; max-width: 100%; }
-.slideshow-wrap .ss-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; border: 0; border-radius: 50%; background: rgba(0,0,0,.45); color: #fff; font-size: 1.6em; line-height: 1; padding: .15em .15em; cursor: pointer; opacity: .85; }
-.slideshow-wrap .ss-arrow:hover { background: rgba(0,0,0,.7); opacity: 1; }
-.slideshow-wrap .ss-prev { left: .5em; }
-.slideshow-wrap .ss-next { right: .5em; }
+.slideshow-wrap .ss-arrow { position: absolute; top: 0; bottom: 0; z-index: 2; width: 15%; border: 0; border-radius: 0; color: #fff; font-size: 44px; line-height: 1; display: flex; align-items: center; cursor: pointer; opacity: 0; transition: opacity .2s; }
+.slideshow-wrap:hover .ss-arrow { opacity: 1; }
+.slideshow-wrap .ss-prev { left: 0; justify-content: flex-start; padding: 0 0 0 8px; background: linear-gradient(to right, rgba(0,0,0,.4), transparent); }
+.slideshow-wrap .ss-next { right: 0; justify-content: flex-end; padding: 0 8px 0 0; background: linear-gradient(to left, rgba(0,0,0,.4), transparent); }
+@media (hover: none) { .slideshow-wrap .ss-arrow { opacity: .9; } }
 </style>
 <div class="slideshow-wrap" id="{{ sid }}-wrap">
 <div class="pswp-gallery slideshow" id="{{ sid }}">
