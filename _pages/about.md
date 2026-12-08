@@ -74,9 +74,9 @@ You can also take a look at our [poster](https://tobicn.github.io/TobiasConstien
 </details>
 
 <details class="project" markdown="1">
-<summary>Adults Play Too! <span class="tag">In print</span></summary>
+<summary>Adults Play Too! <span class="tag">Published</span></summary>
 
-Often forgotten, yet nonetheless true: adults play too! In this collaborative study with Rinat Feniger-Schaal and Amitai Stern (University of Haifa), we used a [pre-registered systematic review](https://osf.io/wcdga/overview) to map existing quantitative measures of adult playfulness. What we found: everybody is playing a different game. There is little convergence between prevalent measures of adult playfulness, which means that few studies are actually comparable. Our manuscript has been accepted for publication in the *International Journal of Play* and is currently in production.
+Often forgotten, yet nonetheless true: adults play too! In this collaborative study with Rinat Feniger-Schaal and Amitai Stern (University of Haifa), we used a [pre-registered systematic review](https://osf.io/wcdga/overview) to map existing quantitative measures of adult playfulness. What we found: everybody is playing a different game. There is little convergence between prevalent measures of adult playfulness, which means that few studies are actually comparable. Our manuscript has just been published in the *[International Journal of Play](https://tobicn.github.io/TobiasConstien/publication/2026-12-07-playing-a-different-game)*.
 
 </details>
 
