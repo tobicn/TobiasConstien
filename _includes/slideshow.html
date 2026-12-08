@@ -1,5 +1,17 @@
 {%- assign base = include.folder | prepend: '/' | replace: '//', '/' -%}
-<div class="pswp-gallery slideshow" id="{{ include.id | default: 'deck' }}">
+{%- assign sid = include.id | default: 'deck' -%}
+<style>
+.slideshow-wrap { position: relative; margin: 1em 0; }
+.slideshow-wrap .slideshow a { display: none; }
+.slideshow-wrap .slideshow a.current { display: block; }
+.slideshow-wrap .slideshow img { display: block; width: 100%; max-width: 100%; }
+.slideshow-wrap .ss-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; border: 0; border-radius: 50%; background: rgba(0,0,0,.45); color: #fff; font-size: 1.6em; line-height: 1; padding: .15em .45em; cursor: pointer; opacity: .85; }
+.slideshow-wrap .ss-arrow:hover { background: rgba(0,0,0,.7); opacity: 1; }
+.slideshow-wrap .ss-prev { left: .5em; }
+.slideshow-wrap .ss-next { right: .5em; }
+</style>
+<div class="slideshow-wrap" id="{{ sid }}-wrap">
+<div class="pswp-gallery slideshow" id="{{ sid }}">
   {% for i in (1..include.count) %}
     {%- assign stem = base | append: '/slide-' | append: i -%}
     {%- assign jpg_path = stem | append: '.jpg' -%}
@@ -13,11 +25,33 @@
     <a href="{{ src | relative_url }}"
        data-pswp-width="1920" data-pswp-height="1080"
        target="_blank"
-       {% unless forloop.first %}style="display:none"{% endunless %}>
-      {% if forloop.first %}
-        <img src="{{ src | relative_url }}"
-             alt="{{ include.title | default: 'Slideshow' }}" style="max-width:100%">
-      {% endif %}
+       {% if forloop.first %}class="current"{% endif %}>
+      <img src="{{ src | relative_url }}"
+           alt="{{ include.title | default: 'Slideshow' }} – slide {{ i }}"
+           {% unless forloop.first %}loading="lazy"{% endunless %}>
     </a>
   {% endfor %}
 </div>
+{%- if include.count > 1 -%}
+<button type="button" class="ss-arrow ss-prev" aria-label="Previous slide">&#8249;</button>
+<button type="button" class="ss-arrow ss-next" aria-label="Next slide">&#8250;</button>
+{%- endif -%}
+</div>
+<script>
+(function () {
+  var wrap = document.getElementById('{{ sid }}-wrap');
+  var links = wrap.querySelectorAll('.slideshow a');
+  var prev = wrap.querySelector('.ss-prev');
+  var next = wrap.querySelector('.ss-next');
+  var cur = 0;
+  function show(n) {
+    links[cur].classList.remove('current');
+    cur = (n + links.length) % links.length;
+    links[cur].classList.add('current');
+  }
+  if (prev && next) {
+    prev.addEventListener('click', function () { show(cur - 1); });
+    next.addEventListener('click', function () { show(cur + 1); });
+  }
+})();
+</script>
