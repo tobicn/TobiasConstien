@@ -8,7 +8,7 @@ date: 2026-12-07
 venue: 'International Journal of Play'
 paperurl: 'https://tobicn.github.io/TobiasConstien/files/2026-12-07-playing-a-different-game.pdf'
 bibtexurl: 'https://tobicn.github.io/TobiasConstien/files/2026-12-07-playing-a-different-game.ris'
-citation: 'Feniger-Schaal, R., <b>Constien, T.</b>, & Stern, A. (2026). Everyone’s playing a different game: A systematic review of quantitative measurement tools and conceptualizations of adult playfulness. <i>International Journal of Play</i>, 1-18. *Advanced online publication*. https://doi.org/10.1080/21594937.2026.2752818'
+citation: 'Feniger-Schaal, R., <b>Constien, T.</b>, & Stern, A. (2026). Everyone’s playing a different game: A systematic review of quantitative measurement tools and conceptualizations of adult playfulness. <i>International Journal of Play</i>, 1-18. <i>Advanced online publication</i>. https://doi.org/10.1080/21594937.2026.2752818'
 ---
 
 [Download PDF]({{ 'files/2026-12-07-playing-a-different-game.pdf' | relative_url }}){: .btn .btn--primary target="_blank" rel="noopener"}
@@ -24,4 +24,4 @@ The review reveals that the study of adult playfulness remains characterized by 
 
 # Open Science
 
-{% include open-science.html prereg="https://osf.io/kwjua/overview" osf="https://osf.io/wcdga/" data="https://osf.io/kwjua/resources" code="https://osf.io/kwjua/resources" paper="https://www.tandfonline.com/doi/full/10.1080/21594937.2026.2752818" %}
+{% include open-science.html prereg="https://osf.io/kwjua/overview" osf="https://osf.io/wcdga/" data="https://osf.io/kwjua/resources" paper="https://www.tandfonline.com/doi/full/10.1080/21594937.2026.2752818" %}
