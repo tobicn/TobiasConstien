@@ -21,7 +21,3 @@ Empirical evidence and theoretical accounts increasingly highlight the role of p
 # Open Science
 
 {% include open-science.html prereg="https://aspredicted.org/ggdg-5q39.pdf" osf="https://osf.io/a5473/" paper="https://www.sciencedirect.com/science/article/pii/S0885201426000900?via%3Dihub" %}
-
-# Paper
-
-{% include pdf-modal.html id="paper1" file="/files/2026-07-31-not-an-extra.pdf" label="Read the paper" %}
