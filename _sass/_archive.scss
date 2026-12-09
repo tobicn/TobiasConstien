@@ -1,4 +1,44 @@
-.talks-year { margin-bottom: 1em; }
+.talks-year {margin-bottom: 1em;}
+
+.talks-year > .talks-year__summary {
+  display: flex;               /* arrow and year on one line */
+  align-items: center;
+  gap: 0.5em;
+  cursor: pointer;
+  list-style: none;
+  padding: 0.4em 0.8em;
+  background: rgba(0, 0, 0, 0.05);
+  border-left: 4px solid #52adc8;   /* accent; swap for your theme colour */
+  border-bottom: 1px solid #ddd;
+  border-radius: 3px;
+}
+.talks-year > .talks-year__summary:hover {
+  background: rgba(0, 0, 0, 0.09);
+}
+
+/* hide the native marker (the big black triangle) in all browsers */
+.talks-year > .talks-year__summary::-webkit-details-marker { display: none; }
+.talks-year > .talks-year__summary::marker { content: ""; }
+
+/* custom arrow */
+.talks-year > .talks-year__summary::before {
+  content: "▸";
+  display: inline-block;
+  transition: transform 0.15s;
+}
+.talks-year[open] > .talks-year__summary::before {
+  transform: rotate(90deg);
+}
+
+/* neutralise the theme's h2 margins/borders inside the summary */
+.talks-year > .talks-year__summary > .talks-year__heading {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.25em;
+}
+
+.talks-year[open] > .talks-year__summary { margin-bottom: 1em; }
 
 .talks-year__summary {
   cursor: pointer;
