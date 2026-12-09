@@ -39,21 +39,3 @@
 }
 
 .talks-year[open] > .talks-year__summary { margin-bottom: 1em; }
-
-.talks-year__summary {
-  cursor: pointer;
-  list-style: none;            /* hides default marker in Firefox/Chrome */
-  border-bottom: 1px solid #ddd;
-}
-.talks-year__summary::-webkit-details-marker { display: none; }  /* Safari */
-
-.talks-year__summary::before {
-  content: "▸";
-  display: inline-block;
-  margin-right: 0.4em;
-  transition: transform 0.15s;
-}
-.talks-year[open] > .talks-year__summary::before { transform: rotate(90deg); }
-
-.talks-year__heading { display: inline; margin: 0; }
-.talks-year__count { font-size: 0.7em; font-weight: normal; opacity: 0.6; }
