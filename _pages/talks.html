@@ -25,13 +25,20 @@ author_profile: true
 {% assign current_year = site.time | date: "%Y" %}
 
 {% for year in talks_by_year %}
-  <details class="talks-year" {% if year.name == current_year or forloop.first %}open{% endif %}>
-    <summary class="talks-year__summary">
-      <h2 class="talks-year__heading">{{ year.name }}</h2>
-    </summary>
-    {% assign year_talks = year.items | sort: "date" | reverse %}
+  {% assign year_talks = year.items | sort: "date" | reverse %}
+
+  {% if year.name == current_year or forloop.first %}
     {% for post in year_talks %}
       {% include archive-single-talk.html %}
     {% endfor %}
-  </details>
+  {% else %}
+    <details class="talks-year">
+      <summary class="talks-year__summary">
+        <h2 class="talks-year__heading">{{ year.name }}</h2>
+      </summary>
+      {% for post in year_talks %}
+        {% include archive-single-talk.html %}
+      {% endfor %}
+    </details>
+  {% endif %}
 {% endfor %}
