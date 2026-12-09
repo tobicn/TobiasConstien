@@ -27,7 +27,7 @@ author_profile: true
 {% for year in talks_by_year %}
   <details class="talks-year" {% if year.name == current_year or forloop.first %}open{% endif %}>
     <summary class="talks-year__summary">
-      <h2 class="talks-year__heading">{{ year.name }} <span class="talks-year__count">({{ year.items.size }})</span></h2>
+      <h2 class="talks-year__heading">{{ year.name }}</h2>
     </summary>
     {% assign year_talks = year.items | sort: "date" | reverse %}
     {% for post in year_talks %}
