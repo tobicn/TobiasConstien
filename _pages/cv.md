@@ -131,7 +131,7 @@ Professional Memberships
 * American Psychological Society (APA) - Division 7 (Developmental Psychology)
 * Children’s Research Network (CRN)
 * Cognitive Development Society (CDS)
-* * Editorial Board [*Dramatherapy*](https://www.intellectbooks.com/dramatherapy)
+* Editorial Board [*Dramatherapy*](https://www.intellectbooks.com/dramatherapy)
 * Executive Committee: [UCD Childhood and Human Development Research Centre](https://child.ucd.ie)
 
 
