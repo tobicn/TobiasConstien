@@ -4,7 +4,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/2025-12-04-full-picture
 venue: "Children's Research Network - Annual Conference"
-date: 2026-01-19
+date: 2025-12-04
 location: "University College Dublin, Ireland"
 ---
 
