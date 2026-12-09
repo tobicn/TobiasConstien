@@ -128,8 +128,10 @@ Developing and teaching seminars for undergraduate students in the dramatherapy 
 Professional Memberships
 ======
 
-* Editorial Board [*Dramatherapy*](https://www.intellectbooks.com/dramatherapy)
-* Executive Committee: [UCD Childhood and Human Development Research Centre](https://child.ucd.ie)
+* American Psychological Society (APA) - Division 7 (Developmental Psychology)
 * Children’s Research Network (CRN)
 * Cognitive Development Society (CDS)
+* * Editorial Board [*Dramatherapy*](https://www.intellectbooks.com/dramatherapy)
+* Executive Committee: [UCD Childhood and Human Development Research Centre](https://child.ucd.ie)
+
 
